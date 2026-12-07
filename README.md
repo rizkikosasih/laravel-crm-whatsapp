@@ -61,8 +61,8 @@ Aplikasi ini telah dimodernisasi sepenuhnya dari stack legacy (Laravel 10 + Admi
 
 ```bash
 # Clone repository
-git clone https://github.com/rizkikosasih/crm-web-whatsapp.git
-cd crm-web-whatsapp
+git clone https://github.com/rizkikosasih/laravel-crm-whatsapp.git
+cd laravel-crm-whatsapp
 
 # Install Composer packages
 composer install
