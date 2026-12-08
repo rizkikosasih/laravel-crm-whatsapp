@@ -6,7 +6,7 @@ Aplikasi ini telah dimodernisasi sepenuhnya dari stack legacy (Laravel 10 + Admi
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
 1. **Dashboard Interaktif & Log Histori**:
    - Ringkasan indikator transaksi (Belum Bayar, Lunas, Pengiriman, Selesai).
@@ -33,7 +33,7 @@ Aplikasi ini telah dimodernisasi sepenuhnya dari stack legacy (Laravel 10 + Admi
 
 ---
 
-## 🛠️ Stack Teknologi
+## Stack Teknologi
 
 - **Backend**: Laravel 12, PHP >= 8.2
 - **Frontend Stack**: Livewire 3, Alpine.js 3, Tailwind CSS v4
@@ -45,7 +45,7 @@ Aplikasi ini telah dimodernisasi sepenuhnya dari stack legacy (Laravel 10 + Admi
 
 ---
 
-## ⚙️ Persyaratan Sistem
+## Persyaratan Sistem
 
 - PHP >= 8.2
 - Composer
@@ -55,19 +55,16 @@ Aplikasi ini telah dimodernisasi sepenuhnya dari stack legacy (Laravel 10 + Admi
 
 ---
 
-## 💻 Langkah Instalasi Lokal
+## Langkah Instalasi Lokal
 
 ### 1. Kloning Project & Pasang Dependensi
 
+Kloning repositori, pasang paket Composer, dan pasang dependensi npm:
+
 ```bash
-# Clone repository
 git clone https://github.com/rizkikosasih/laravel-crm-whatsapp.git
 cd laravel-crm-whatsapp
-
-# Install Composer packages
 composer install
-
-# Install npm packages
 npm install
 ```
 
@@ -80,15 +77,19 @@ cp .env.example .env
 php artisan key:generate
 ```
 
-Isi kredensial external API Anda:
+Isi kredensial API eksternal pada berkas `.env`.
+
+Konfigurasi Evolution API (WhatsApp Gateway):
 
 ```env
-# Evolution API (WhatsApp Gateway)
 EVOLUTION_API_URL=http://localhost:8080
 EVOLUTION_API_KEY=your_evolution_api_key
 EVOLUTION_INSTANCE_NAME=crm-whatsapp
+```
 
-# ImageKit.io Credentials
+Konfigurasi kredensial ImageKit.io:
+
+```env
 IMAGEKIT_PUBLIC_KEY="your_imagekit_public_key"
 IMAGEKIT_PRIVATE_KEY="your_imagekit_private_key"
 IMAGEKIT_ENDPOINT_URL="https://ik.imagekit.io/your_endpoint_id"
@@ -111,7 +112,7 @@ npm run dev-all
 
 ---
 
-## 🐳 Docker Stack & Evolution API (WhatsApp Gateway)
+## Docker Stack & Evolution API (WhatsApp Gateway)
 
 Aplikasi Evolution API dijalankan secara lokal menggunakan Docker Compose yang telah dikonfigurasi di dalam project.
 
@@ -124,20 +125,24 @@ Aplikasi Evolution API dijalankan secara lokal menggunakan Docker Compose yang t
 
 ---
 
-## 🧪 Pengujian & Formatter
+## Pengujian & Formatter
 
 Seluruh kode dalam project ini wajib mengikuti standar kerapian Prettier sebelum di-commit.
 
-```bash
-# Jalankan formatting kode otomatis
-npm run format
+Jalankan pemformatan kode otomatis:
 
-# Jalankan pengujian unit dan fitur (PHPUnit)
+```bash
+npm run format
+```
+
+Jalankan pengujian unit dan fitur (PHPUnit):
+
+```bash
 php artisan test
 ```
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
 Project ini dirilis di bawah lisensi [MIT License](LICENSE).
