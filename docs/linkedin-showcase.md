@@ -8,7 +8,7 @@ Dokumen ini berisi materi siap pakai untuk publikasi portofolio atau postingan *
 
 - **Judul Proyek (Project Title)**: CRM Web WhatsApp Integration (Laravel 12 & TALL Stack)
 - **Kategori Proyek**: Web Development / Systems Integration
-- **URL Repositori**: `https://github.com/rizkikosasih/crm-web-whatsapp`
+- **URL Repositori**: `https://github.com/rizkikosasih/laravel-crm-whatsapp`
 - **Keahlian Terkait (Skills)**:
   - Laravel Framework (v12)
   - TALL Stack (Tailwind CSS v4, Alpine.js, Livewire 3)
@@ -55,7 +55,7 @@ Sistem ini dirancang untuk mengotomatisasi interaksi dengan pelanggan dan memang
 - **Kredensial**: Diisolasi penuh pada berkas `.env` dan diakses melalui caching-safe `config()` wrapper.
 
 📂 **Lihat Repositori & Dokumentasi Lengkap**:
-👉 [github.com/rizkikosasih/crm-web-whatsapp](https://github.com/rizkikosasih/crm-web-whatsapp)
+👉 [github.com/rizkikosasih/laravel-crm-whatsapp](https://github.com/rizkikosasih/laravel-crm-whatsapp)
 
 ---
 
